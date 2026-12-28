@@ -1,0 +1,54 @@
+1225 843 True ok
+1226 844 True ok
+1227 845 True ok
+1228 846 True ok
+1229 847 True ok
+1230 847 True ok
+1231 848 True ok
+1232 848 True ok
+1233 849 True ok
+1234 850 True ok
+1235 851 True ok
+1236 851 True ok
+1237 852 True ok
+1238 853 True ok
+1239 854 True ok
+1240 855 True ok
+1241 856 True ok
+1242 856 True ok
+1243 857 True ok
+1244 858 True ok
+1245 858 True ok
+1246 859 True ok
+1247 859 True ok
+1248 860 True ok
+1249 861 True ok
+1250 862 True ok
+negative control: inflated claim rejected size mismatch
+negative control: duplicate rejected duplicate
+negative control: out of range rejected out of range
+negative control: forbidden pair inserted rejected forbidden pair 2,6
+VERIFY PASS 26 values 844 .. 862
+edges n=1250 direct 1938 algebraic 1938 equal True
+witnesses independent-set check (algebraic edges) PASS
+bruteforce a(30) = 22 known None
+bruteforce a(40) = 31 known None
+bruteforce a(50) = 38 known None
+bruteforce a(64) = 49 known 49
+bruteforce a(80) = 60 known None
+bruteforce a(100) = 73 known 73
+bruteforce a(120) = 85 known None
+VERIFY2 PASS
+control 64 49
+n=64 K=49 alpha>=K:1 nodes=0 folds=5
+control 64 50
+n=64 K=50 alpha>=K:0 nodes=0 folds=5
+control 100 73
+n=100 K=73 alpha>=K:1 nodes=0 folds=10
+control 100 74
+n=100 K=74 alpha>=K:0 nodes=0 folds=10
+control 500 350
+n=500 K=350 alpha>=K:1 nodes=16 folds=190
+control 500 351
+n=500 K=351 alpha>=K:0 nodes=85 folds=837
+RUN PASS

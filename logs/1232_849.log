@@ -1,0 +1,5 @@
+n=1232 K=849 alpha>=K:0 nodes=770344 folds=9443269
+
+real	25m32.300s
+user	2m34.936s
+sys	0m19.493s
